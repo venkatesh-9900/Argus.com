@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Argus Intelligence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo fade-element">Argus</div>
+
+    <nav class="nav-links fade-element">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Research</a>
+      <a href="#">Studios</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="nav-right fade-element">
+   <button class="boton-elegante" onclick="window.location.href='signup.html'">Signup</button>
+
+      <label class="container">
+  <input type="checkbox">
+  <div class="checkmark">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</label>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>What Do You Want To Create</h1>
+      <p>
+        Create your own website with an intuitive drag-and-drop editor, 
+        no-code design features, and innovative AI tools.
+      </p>
+      <button class="button">
+  <div class="dots_border"></div>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+    class="sparkle"
+  >
+    <path
+      class="path"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      stroke="black"
+      fill="black"
+      d="M14.187 8.096L15 5.25L15.813 8.096C16.0231 8.83114 16.4171 9.50062 16.9577 10.0413C17.4984 10.5819 18.1679 10.9759 18.903 11.186L21.75 12L18.904 12.813C18.1689 13.0231 17.4994 13.4171 16.9587 13.9577C16.4181 14.4984 16.0241 15.1679 15.814 15.903L15 18.75L14.187 15.904C13.9769 15.1689 13.5829 14.4994 13.0423 13.9587C12.5016 13.4181 11.8321 13.0241 11.097 12.814L8.25 12L11.096 11.187C11.8311 10.9769 12.5006 10.5829 13.0413 10.0423C13.5819 9.50162 13.9759 8.83214 14.186 8.097L14.187 8.096Z"
+    ></path>
+    <path
+      class="path"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      stroke="black"
+      fill="black"
+      d="M6 14.25L5.741 15.285C5.59267 15.8785 5.28579 16.4206 4.85319 16.8532C4.42059 17.2858 3.87853 17.5927 3.285 17.741L2.25 18L3.285 18.259C3.87853 18.4073 4.42059 18.7142 4.85319 19.1468C5.28579 19.5794 5.59267 20.1215 5.741 20.715L6 21.75L6.259 20.715C6.40725 20.1216 6.71398 19.5796 7.14639 19.147C7.5788 18.7144 8.12065 18.4075 8.714 18.259L9.75 18L8.714 17.741C8.12065 17.5925 7.5788 17.2856 7.14639 16.853C6.71398 16.4204 6.40725 15.8784 6.259 15.285L6 14.25Z"
+    ></path>
+    <path
+      class="path"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      stroke="black"
+      fill="black"
+      d="M6.5 4L6.303 4.5915C6.24777 4.75718 6.15472 4.90774 6.03123 5.03123C5.90774 5.15472 5.75718 5.24777 5.5915 5.303L5 5.5L5.5915 5.697C5.75718 5.75223 5.90774 5.84528 6.03123 5.96877C6.15472 6.09226 6.24777 6.24282 6.303 6.4085L6.5 7L6.697 6.4085C6.75223 6.24282 6.84528 6.09226 6.96877 5.96877C7.09226 5.84528 7.24282 5.75223 7.4085 5.697L8 5.5L7.4085 5.303C7.24282 5.24777 7.09226 5.15472 6.96877 5.03123C6.84528 4.90774 6.75223 4.75718 6.697 4.5915L6.5 4Z"
+    ></path>
+  </svg>
+  <span class="text_button">Explore Now</span>
+</button>
+
+    </div>
+  </section>
+  <!-- CREATE SECTION -->
+
+  <!-- CREATE SECTION -->
+   <!-- CREATE SECTION -->
+  <section class="create-section small">
+  <h2>What do you want to create?</h2>
+  <p>Start generating with a simple conversation.</p>
+
+  <div class="create-box">
+    <button class="plus-btn" id="plusBtn">+</button>
+    <input type="text" id="ideaInput" placeholder="" />
+    <button class="send-btn">›</button>
+
+    <!-- Floating Glass Upload Popup -->
+    <div class="upload-popup" id="uploadPopup">
+      <div class="arrow-up"></div>
+      <label for="fileUpload">📁 Upload a file</label>
+      <input type="file" id="fileUpload" hidden>
+
+      <label for="photoUpload">🖼️ Upload a photo</label>
+      <input type="file" id="photoUpload" accept="image/*" hidden>
+
+      <label for="cameraUpload">📷 Take a photo</label>
+      <input type="file" id="cameraUpload" accept="image/*" capture="camera" hidden>
+    </div>
+  </div>
+
+  <div class="suggestions">
+    <div class="new-tag">New</div>
+    <span>Edit video with chat. <a href="#">Learn more.</a></span>
+    <span class="arrow">→</span>
+  </div>
+
+  <div class="ideas">
+    <span>Generate a dramatic aerial video shot of NYC</span>
+    <span><a href="#">Design a Scandinavian style living room</a></span>
+    <span>Make an ad photo for my sneaker brand</span>
+  </div>
+</section>
+
+<!-- TRUSTED BY SECTION -->
+<section class="trusted-section">
+  <!-- Scrolling Ribbon -->
+  <div class="logo-ribbon">
+    <div class="ribbon-track">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Ubisoft_logo.svg" alt="Ubisoft">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Robinhood_Logo.svg" alt="Robinhood">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Shutterstock_Logo.svg" alt="Shutterstock">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Target_logo.svg" alt="Target">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Dolce_%26_Gabbana_logo.svg" alt="D&G">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Lionsgate_2022.svg" alt="Lionsgate">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Moncler_Logo.svg" alt="Moncler">
+    </div>
+  </div>
+
+  <!-- Description Section -->
+  <div class="trusted-content">
+    <h2>Technology for<br>creating anything.</h2>
+    <p>
+      Argus is a global AI research and technology company working with leading organizations 
+      across entertainment, media, advertising, science, and product development. 
+      We build foundational AI frameworks and models to create 
+      intelligent, multimodal systems for the future.
+    </p>
+
+    <button class="start-btn">Start Creating</button>
+
+    <div class="use-cases">
+      <span class="case active">Mood Boards</span>
+      <span class="case">Virtual Staging</span>
+      <span class="case">Character Performance</span>
+      <span class="case">Virtual Try-On</span>
+      <span class="case">Design Explorations</span>
+      <span class="case">Storyboarding</span>
+      <span class="case">Animatics</span>
+      <span class="case">Generate Yourself</span>
+      <span class="case">Visual Effects</span>
+    </div>
+  </div>
+</section>
+
+<!-- STAGE ANY SPACE SECTION -->
+<section class="stage-section">
+  <div class="stage-left">
+    <h2>Stage Any Space in Seconds</h2>
+    <p>
+      Dress a space without any complex 3D workflows or compositing.  
+      Simply provide a reference image of your room alongside the items you’d like to see in it.
+    </p>
+
+    <div class="stage-options">
+      <img src="https://cdn-icons-png.flaticon.com/512/2490/2490423.png" alt="Room" class="room-icon">
+      <div>
+        <h4>Stage the room with...</h4>
+        <div class="option-buttons">
+          <button>a couch</button>
+          <button>a coffee table</button>
+          <button>plants</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stage-right">
+    <!-- Replace this video link with your own -->
+  <video 
+  autoplay 
+  loop 
+  muted 
+  playsinline 
+  preload="auto" 
+  class="stage-video">
+  <source src="videos/staging-demo.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+</div>
+</section>
+
+
+<!-- NEWS HIGHLIGHTS SECTION -->
+<!-- NEWS HIGHLIGHTS SECTION -->
+<section class="news-highlight-section">
+  <h2>News</h2>
+
+  <div class="news-highlight-grid">
+
+    <!-- Card 1 -->
+    <div class="news-highlight-card">
+      <div class="news-highlight-img">
+        <video autoplay loop muted playsinline>
+          <source src="videos/Redbull-demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <h3>Introducing Argus Nova</h3>
+      <p class="news-meta">Research / July 26, 2025</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="news-highlight-card">
+      <div class="news-highlight-img">
+        <video autoplay loop muted playsinline>
+          <source src="videos/Jbl-demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <h3>Exploring the Future of Filmmaking with Tribeca Festival 2024</h3>
+      <p class="news-meta">News / May 11, 2024</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="news-highlight-card">
+      <div class="news-highlight-img">
+        <video autoplay loop muted playsinline>
+          <source src="videos/Koenigsegg-demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <h3>Argus Partners with Lionsgate</h3>
+      <p class="news-meta">News / September 19, 2024</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- SHOWCASE VIDEO GRID SECTION -->
+<!-- ============================= -->
+<section class="showcase-section">
+  <h2>Made with Argus AI</h2>
+
+  <div class="showcase-grid">
+
+    <!-- Video 1 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/lonely flame.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>The Lonely Little Flame</h3>
+        <p>A short film made with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- Video 2 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/Audi ai.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>The Herd</h3>
+        <p>A short film made with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- Video 3 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/Javeline ai.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>The Retrieval</h3>
+        <p>A short film made with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- Video 4 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/NY Zoo.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>New York is a Zoo</h3>
+        <p>A visual story made with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- Video 5 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/Apes.ai.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>Scimmia Vede</h3>
+        <p>A short art film generated with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- Video 6 -->
+    <div class="showcase-card">
+      <video autoplay loop muted playsinline>
+        <source src="videos/Fastlane ai.mp4" type="video/mp4">
+      </video>
+      <div class="overlay">
+        <h3>Fast and Furious</h3>
+        <p>A visual story made with Argus Gen-4</p>
+        <button class="play-btn">▶</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ============================= -->
+<!-- VIDEO POPUP LIGHTBOX -->
+<!-- ============================= -->
+<div class="video-popup" id="videoPopup">
+  <div class="video-popup-content">
+    <span class="close-popup" id="closePopup">&times;</span>
+    <video id="popupVideo" controls autoplay playsinline></video>
+  </div>
+</div>
+
+<!-- ============================= -->
+<!-- FULL-WIDTH HERO VIDEO SECTION -->
+<!-- ============================= -->
+<section class="fullwidth-video-section">
+  <video autoplay loop muted playsinline>
+    <source src="videos/Argus.ai.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="video-overlay-text">
+    <p>Made with <span>Argus Gen-4</span></p>
+  </div>
+</section>
+<!--Footer section-->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Product</h4>
+      <a href="#">Features</a>
+      <a href="#">Enterprise</a>
+      <a href="#">Bugbot</a>
+      <a href="#">CLI</a>
+      <a href="#">Pricing</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Resources</h4>
+      <a href="#">Download</a>
+      <a href="#">Web Agents</a>
+      <a href="#">Changelog</a>
+      <a href="#">Docs</a>
+      <a href="#">Forum</a>
+      <a href="#">Status</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Company</h4>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Community</a>
+      <a href="#">Students</a>
+      <a href="#">Brand</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Legal</h4>
+      <a href="terms.html" target="_blank">Terms & Conditions</a>
+      <a href="privacy.html" target="_blank">privacy & Policy</a>
+      <a href="contact.html" target="_blank">contact</a>
+      <a href="support.html" target="_blank">support</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Connect</h4>
+      <a href="#">X</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-left">
+      <p>© 2025 Argus Intelligence. <span class="cert">🛡 SOC 2 Certified</span></p>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-actions">
+        <button class="action-btn">🌓</button>
+        <button class="action-btn">⚙️</button>
+        <button class="action-btn">🌐 English ▼</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
